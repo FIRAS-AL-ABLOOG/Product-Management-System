@@ -1,0 +1,112 @@
+:root{
+--background-body: aliceblue;
+--full-color:black;
+--bacground-inputs:white;
+--focus-inputs: whitesmoke;
+--total:rgb(223, 12, 12);
+--back-button:rgb(28, 1, 52);
+--hover-button:rgb(39, 2, 70);
+--text-button:aliceblue;
+--delete: rgb(195, 30, 30);
+}
+
+
+*{
+    margin: 0; padding: 0;
+
+}
+body{
+ background-color:var(--background-body);
+ color: var(--full-color);
+ font-family: sans-serif; 
+
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.head{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0px ;
+}
+input{
+    width: 100%;
+    height: 40px;
+    outline: none;
+    border: none;
+    background-color:var(--bacground-inputs);
+    margin: 4px 0;
+    padding: 4px;
+}
+input:focus{
+    background-color:var(--focus-inputs);
+    transform: scale(1.1);
+    border-radius: 10px;
+}
+.price input{
+    width: 20%;
+}
+#total{
+    padding: 5px 3px;
+    background-color: var(--total);
+    border-radius: 5px;
+}
+#total::before{
+    content: 'total : ';
+}
+button{
+width: 50%;
+height: 30px;
+background-color:var(--back-button);
+color:var(--text-button);
+margin-top: 5px;
+border: none;
+cursor: pointer;
+transition: 0.5s;
+border-radius: 10px;
+}
+button:hover{
+background-color: var(--hover-button);
+letter-spacing: 2px;
+
+}
+button:active{
+    transform:scale(0.95);
+}
+.btnsearch{
+    display: flex;
+    justify-content:space-around;
+    margin-top: 10px;
+}
+.btnsearch button{
+    width: 40%;
+}
+#search{
+    text-align: center;
+    font-size: 18px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+table th{
+    text-transform: uppercase;
+
+}
+th,td{
+    padding: 5px;
+}
+tbody button{
+    padding:4 px;
+    width:70%;
+}
+#deleteA{
+    width: 100%;
+    background-color: var(--delete);
+}
+
+#ptnexport{
+    width: 20%;
+}
